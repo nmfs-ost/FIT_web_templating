@@ -15,7 +15,8 @@
     }
   ],
   "authors": "J. Cope",
-  "background_text": "The SAC tool uses Stock Synthesis to implement several common data-limited assessment methods all in one modelling framework. Under a unified modelling framework, additional data can be added as it becomes available. The tool builds Stock Synthesis files for provided data and life history information. It produces plots and tables for each model run via the r4ss package, as well as additional screen output for easy interpretation and provide a variety of additional applications to diagnose and explore model behavior.",
+  "background_text": "The SAC tool uses Stock Synthesis to implement several common data-limited assessment methods all in one modelling framework. Under a unified modelling framework, additional data can be added as it becomes available. The tool builds Stock Synthesis files from provided data and life history information. It produces plots and tables for each model run via the r4ss package, as well as additional screen output for easy interpretation and provide a variety of additional applications to diagnose and explore model behavior.",
+  "citation": "https://doi.org/10.1016/j.fishres.2023.106859",
   "maintainer_name": "Jason Cope",
   "maintainer_email":"jason.cope@noaa.gov",
   "source_code_link": "https://github.com/shcaba/SS-DL-tool",
